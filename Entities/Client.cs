@@ -13,5 +13,7 @@ namespace fiado_sys_back.Entities
         public string FullName { get; set; }
         public string? Phone { get; set; }
         public bool IsSuspended { get; set; } = false;
+        public ICollection<Debt> Debts { get; set; } = new List<Debt>();
+        public ICollection<Payment> Payments { get; set; } = new List<Payment>();
     }
 }
