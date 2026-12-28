@@ -18,5 +18,6 @@ namespace fiado_sys_back.Entities
         [Required]
         [ForeignKey(nameof(clientId))]
         public int clientId { get; set; }
+        public Client Client { get; set; } = null!;
     }
 }
